@@ -1,4 +1,4 @@
-dhp>=0.0.10
+dhp>=0.0.15
 mock>=1.0.1
 paramiko>=1.17.0
 pytest>=2.5.2
